@@ -1,0 +1,121 @@
+workflow_id,created_date,category,owner_team,status,sla_days,actual_days_to_close,within_sla,notes
+WF-2001,2026-01-24,Document review,Finance,Closed,2,8,No,Data updated
+WF-2002,2026-01-04,Document review,Legal,Delayed,5,5,Yes,Missing document
+WF-2003,2026-01-03,Shipment follow-up,IT,Delayed,3,5,No,Requires follow-up
+WF-2004,2026-02-02,Document review,Finance,In Progress,2,,,Data updated
+WF-2005,2026-02-11,Vendor onboarding,Procurement,Closed,2,1,Yes,Completed normally
+WF-2006,2026-01-20,Vendor onboarding,IT,Closed,5,9,No,Data updated
+WF-2007,2026-01-20,Compliance check,Procurement,Closed,3,4,No,Requires follow-up
+WF-2008,2026-01-11,Shipment follow-up,IT,Closed,2,4,No,Missing document
+WF-2009,2026-01-05,Shipment follow-up,Operations,Closed,5,7,No,Missing document
+WF-2010,2026-02-11,Compliance check,IT,Delayed,5,10,No,Data updated
+WF-2011,2026-02-03,PO tracking,Operations,Closed,3,3,Yes,Missing document
+WF-2012,2026-02-04,Vendor onboarding,Finance,Closed,7,3,Yes,Missing document
+WF-2013,2026-01-07,Vendor onboarding,Finance,In Progress,3,,,Data updated
+WF-2014,2026-02-08,Compliance check,Procurement,Closed,7,10,No,Completed normally
+WF-2015,2026-01-05,Document review,Operations,Delayed,2,8,No,Requires follow-up
+WF-2016,2026-01-28,PO tracking,Finance,Closed,2,8,No,Missing document
+WF-2017,2026-01-17,Shipment follow-up,Legal,Closed,2,2,Yes,Missing document
+WF-2018,2026-01-18,Compliance check,Legal,Closed,7,9,No,Waiting approval
+WF-2019,2026-01-06,Compliance check,Finance,Closed,2,3,No,Waiting approval
+WF-2020,2026-01-11,Document review,Procurement,Closed,3,7,No,Waiting approval
+WF-2021,2026-01-25,Compliance check,Operations,Delayed,7,8,No,Missing document
+WF-2022,2026-01-28,Shipment follow-up,Procurement,In Progress,5,,,Data updated
+WF-2023,2026-01-05,Compliance check,Operations,Closed,3,3,Yes,Missing document
+WF-2024,2026-01-07,Compliance check,Operations,Closed,3,6,No,Missing document
+WF-2025,2026-01-03,Shipment follow-up,Operations,Closed,2,2,Yes,Data updated
+WF-2026,2026-01-24,Shipment follow-up,Finance,Closed,2,7,No,Waiting approval
+WF-2027,2026-01-14,Vendor onboarding,Legal,Closed,2,1,Yes,Requires follow-up
+WF-2028,2026-01-07,Shipment follow-up,Legal,Closed,2,4,No,Completed normally
+WF-2029,2026-01-28,Document review,Legal,Closed,2,6,No,Missing document
+WF-2030,2026-02-15,Document review,IT,Delayed,5,10,No,Completed normally
+WF-2031,2026-02-09,Vendor onboarding,Procurement,In Progress,7,,,Missing document
+WF-2032,2026-01-23,PO tracking,Finance,Delayed,2,9,No,Missing document
+WF-2033,2026-02-06,Document review,Procurement,Closed,3,7,No,Waiting approval
+WF-2034,2026-01-19,Vendor onboarding,Operations,In Progress,2,,,Requires follow-up
+WF-2035,2026-02-14,Shipment follow-up,Procurement,Closed,7,10,No,Completed normally
+WF-2036,2026-02-06,Shipment follow-up,IT,Closed,5,4,Yes,Waiting approval
+WF-2037,2026-01-08,Vendor onboarding,Legal,Closed,7,9,No,Completed normally
+WF-2038,2026-01-07,PO tracking,Operations,In Progress,7,,,Completed normally
+WF-2039,2026-01-14,Document review,Procurement,Delayed,5,7,No,Waiting approval
+WF-2040,2026-01-25,Shipment follow-up,Procurement,Delayed,7,3,Yes,Data updated
+WF-2041,2026-02-11,Vendor onboarding,Procurement,Closed,5,10,No,Waiting approval
+WF-2042,2026-01-29,Compliance check,IT,In Progress,5,,,Completed normally
+WF-2043,2026-02-07,Shipment follow-up,Finance,In Progress,3,,,Data updated
+WF-2044,2026-01-13,Document review,Finance,Closed,5,10,No,Waiting approval
+WF-2045,2026-01-21,Compliance check,Legal,Closed,5,3,Yes,Waiting approval
+WF-2046,2026-01-17,Vendor onboarding,IT,Closed,3,2,Yes,Waiting approval
+WF-2047,2026-01-10,Document review,Finance,Closed,5,7,No,Missing document
+WF-2048,2026-02-10,Vendor onboarding,IT,In Progress,5,,,Missing document
+WF-2049,2026-01-01,PO tracking,Legal,Delayed,7,4,Yes,Requires follow-up
+WF-2050,2026-01-02,Shipment follow-up,Operations,In Progress,5,,,Waiting approval
+WF-2051,2026-01-28,Compliance check,Finance,Delayed,7,4,Yes,Waiting approval
+WF-2052,2026-02-11,Vendor onboarding,Legal,Closed,7,7,Yes,Missing document
+WF-2053,2026-01-27,Shipment follow-up,IT,Closed,7,3,Yes,Requires follow-up
+WF-2054,2026-01-30,Vendor onboarding,Legal,Closed,7,9,No,Missing document
+WF-2055,2026-01-25,PO tracking,Procurement,Closed,2,1,Yes,Waiting approval
+WF-2056,2026-01-11,Shipment follow-up,IT,Delayed,5,2,Yes,Data updated
+WF-2057,2026-01-14,PO tracking,Legal,Delayed,2,6,No,Requires follow-up
+WF-2058,2026-01-30,Shipment follow-up,Operations,Delayed,3,7,No,Data updated
+WF-2059,2026-01-23,Vendor onboarding,IT,In Progress,5,,,Missing document
+WF-2060,2026-01-01,Vendor onboarding,Procurement,Closed,7,7,Yes,Completed normally
+WF-2061,2026-01-07,Shipment follow-up,Finance,Delayed,5,7,No,Requires follow-up
+WF-2062,2026-01-30,Shipment follow-up,Finance,Closed,3,3,Yes,Requires follow-up
+WF-2063,2026-02-11,Compliance check,IT,Closed,3,3,Yes,Requires follow-up
+WF-2064,2026-01-19,Compliance check,Finance,Closed,3,8,No,Completed normally
+WF-2065,2026-02-15,PO tracking,IT,Closed,5,7,No,Missing document
+WF-2066,2026-01-18,Document review,IT,Closed,3,5,No,Requires follow-up
+WF-2067,2026-01-28,Compliance check,Legal,Closed,2,6,No,Requires follow-up
+WF-2068,2026-01-04,Vendor onboarding,Legal,Delayed,5,3,Yes,Data updated
+WF-2069,2026-01-01,Vendor onboarding,Legal,Closed,3,2,Yes,Data updated
+WF-2070,2026-01-07,Compliance check,IT,Closed,3,4,No,Completed normally
+WF-2071,2026-01-10,Shipment follow-up,Procurement,Closed,7,9,No,Data updated
+WF-2072,2026-01-06,Compliance check,Finance,In Progress,5,,,Data updated
+WF-2073,2026-01-06,PO tracking,Legal,Closed,2,9,No,Requires follow-up
+WF-2074,2026-01-15,Shipment follow-up,Operations,Delayed,7,8,No,Requires follow-up
+WF-2075,2026-01-30,Shipment follow-up,Finance,In Progress,7,,,Data updated
+WF-2076,2026-02-08,Vendor onboarding,Procurement,In Progress,3,,,Requires follow-up
+WF-2077,2026-02-12,Document review,IT,In Progress,7,,,Missing document
+WF-2078,2026-01-12,Document review,Operations,Delayed,2,1,Yes,Completed normally
+WF-2079,2026-01-07,Compliance check,Operations,Closed,7,8,No,Waiting approval
+WF-2080,2026-02-15,PO tracking,Legal,Closed,3,6,No,Completed normally
+WF-2081,2026-01-31,Compliance check,Legal,In Progress,3,,,Requires follow-up
+WF-2082,2026-01-17,Compliance check,Legal,Closed,2,5,No,Requires follow-up
+WF-2083,2026-01-26,Document review,Finance,Closed,5,9,No,Requires follow-up
+WF-2084,2026-01-08,Document review,Finance,Closed,3,6,No,Data updated
+WF-2085,2026-02-10,Vendor onboarding,IT,Delayed,2,7,No,Data updated
+WF-2086,2026-02-06,Vendor onboarding,Operations,Closed,7,5,Yes,Missing document
+WF-2087,2026-01-13,PO tracking,Procurement,Delayed,2,9,No,Requires follow-up
+WF-2088,2026-02-09,Shipment follow-up,IT,Closed,2,4,No,Waiting approval
+WF-2089,2026-01-07,Shipment follow-up,Operations,Closed,2,7,No,Completed normally
+WF-2090,2026-01-09,Document review,IT,Closed,5,5,Yes,Missing document
+WF-2091,2026-01-21,Vendor onboarding,Operations,Delayed,7,10,No,Requires follow-up
+WF-2092,2026-02-06,Compliance check,Procurement,In Progress,2,,,Requires follow-up
+WF-2093,2026-01-29,Vendor onboarding,Procurement,Delayed,2,7,No,Waiting approval
+WF-2094,2026-01-31,PO tracking,Finance,In Progress,2,,,Waiting approval
+WF-2095,2026-02-10,Vendor onboarding,Operations,Closed,7,1,Yes,Missing document
+WF-2096,2026-01-14,Vendor onboarding,Legal,Closed,3,8,No,Data updated
+WF-2097,2026-01-16,PO tracking,Finance,Closed,3,1,Yes,Missing document
+WF-2098,2026-01-19,Compliance check,Operations,Closed,7,8,No,Missing document
+WF-2099,2026-01-01,Vendor onboarding,IT,Closed,2,10,No,Completed normally
+WF-2100,2026-01-20,Compliance check,Operations,Delayed,3,8,No,Completed normally
+WF-2101,2026-01-24,Compliance check,Finance,Closed,7,8,No,Missing document
+WF-2102,2026-01-24,Shipment follow-up,IT,In Progress,7,,,Completed normally
+WF-2103,2026-02-06,Document review,Procurement,Closed,5,5,Yes,Data updated
+WF-2104,2026-01-22,Compliance check,Legal,Delayed,2,3,No,Data updated
+WF-2105,2026-01-28,Shipment follow-up,Procurement,In Progress,7,,,Waiting approval
+WF-2106,2026-01-29,Document review,Legal,Closed,2,6,No,Requires follow-up
+WF-2107,2026-01-11,Compliance check,Procurement,Closed,2,5,No,Waiting approval
+WF-2108,2026-01-18,Compliance check,Operations,Delayed,7,6,Yes,Data updated
+WF-2109,2026-02-05,PO tracking,Legal,Closed,7,4,Yes,Data updated
+WF-2110,2026-01-04,PO tracking,Procurement,Closed,7,4,Yes,Missing document
+WF-2111,2026-01-25,PO tracking,Operations,Closed,2,9,No,Waiting approval
+WF-2112,2026-01-26,Compliance check,IT,Closed,5,9,No,Data updated
+WF-2113,2026-02-07,Shipment follow-up,Operations,Closed,3,4,No,Waiting approval
+WF-2114,2026-02-14,Document review,Legal,Delayed,5,10,No,Requires follow-up
+WF-2115,2026-02-03,Shipment follow-up,Legal,In Progress,3,,,Missing document
+WF-2116,2026-01-24,PO tracking,Procurement,Closed,2,3,No,Missing document
+WF-2117,2026-01-23,Document review,Finance,Closed,2,2,Yes,Data updated
+WF-2118,2026-02-01,Compliance check,IT,Closed,3,5,No,Missing document
+WF-2119,2026-01-29,Compliance check,Legal,Closed,3,5,No,Waiting approval
+WF-2120,2026-01-12,PO tracking,Operations,Closed,2,1,Yes,Data updated
